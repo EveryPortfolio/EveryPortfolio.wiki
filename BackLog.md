@@ -1,0 +1,1 @@
+[Google sheet로 이동](https://docs.google.com/spreadsheets/d/132_8cte2tlQRVKm_j5vIq9giC6ltXJ_o-MjokW6a3xA/edit#gid=0)
