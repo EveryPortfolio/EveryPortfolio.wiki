@@ -3,7 +3,7 @@
 * [DB 명세서]()
 * [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
 * [WEB 폴더구조]()
-* [Backlog]()
+* [Backlog](https://github.com/EveryPortfolio/EveryPortfolio/wiki/BackLog)
 * [FlowChart]()
 
 ### API 명세서 목록
