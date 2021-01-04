@@ -1,4 +1,4 @@
- AWS 셋팅 순서
+# 미리보기 - AWS 셋팅 순서
 
 1. EC2 인스턴스 생성
 2. Domain Name(everyportfolio.com) 발급
@@ -7,3 +7,34 @@
 5. DNS 호스팅 설정
 6. 인스턴스 Docker 와 Docker-compose 설정
 7. DB 설정 및 통신 확인
+
+
+
+# 들어가기 앞서
+ 
+ 들어가기 앞서 간단히 알아야 될 것들을 요약해 보았다.
+
+ - AWS 네트워크 구조
+
+![](https://www.rackspace.com/sites/default/files/article-images/blog_297.jpg)
+
+ 1. Region : AWS 인스턴스가 존재할 위치이다. 우리의 서버와 같은 경우 태평양-서울에 위치할 것이다.
+ 2. Availability zone : 한 Region 내엔 여러 가용 공간이 존재하여 이 공간을 선택하여 인스턴스를 올릴수 있으며, 한 리전에 최소 2개의 가용공간이 존재하여 각 가용공간은 분리되어 있다. 장애가 났을 때 서로 분리되어있어 여러 가용공간에 인스턴스를 만들어 두면 안정성이 올라 갈 것이다.
+ 3. VPC(Virtual Private Cloud) : 위와 달리 사용자가 정한 가상 네트워크 공간이다. 서로 연관된 인스턴스를 이 공간에 묶어두고 작업하면 보안적인 측면에서 좋아 질 것이다.
+
+ 즉 AWS 서버를 셋팅할 때 먼저 Region을 고르고 그 안에 AZ(가용 공간)을 설정하며, 뒤에 설정할 DB나 로드 밸런서가 같은 가용 영역에 활동하도록 설정해주어야 한다.
+
+# AWS 인스턴스 생성
+
+![](https://user-images.githubusercontent.com/25100166/103521572-5746ad80-4ebc-11eb-8f3a-10db269c0ec0.JPG)
+
+위의 빨간 박스의 인스턴스 시작을 눌러준다
+
+![](https://user-images.githubusercontent.com/25100166/103521690-85c48880-4ebc-11eb-8f52-c370107bf9b1.JPG)
+
+원하는 운영체제를 선택한다. 우리 서버용 인스턴스는 Amazon Linux 2를 선택했다.
+
+![](https://user-images.githubusercontent.com/25100166/103521838-c58b7000-4ebc-11eb-9596-0320be5708eb.JPG)
+
+원하는 인스턴스 유형을 선택한다. 우린 공짜인 프리티어를 사용하기에 선택권이 없었다.
+
