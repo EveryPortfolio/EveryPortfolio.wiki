@@ -26,6 +26,10 @@
 
 # AWS 인스턴스 생성
 
+![](https://user-images.githubusercontent.com/25100166/103523918-033dc800-4ec0-11eb-9845-ede9de077397.JPG)
+
+접속시 먼저 리전 위치를 선택해 준다
+
 ![](https://user-images.githubusercontent.com/25100166/103521572-5746ad80-4ebc-11eb-8f3a-10db269c0ec0.JPG)
 
 위의 빨간 박스의 인스턴스 시작을 눌러준다
@@ -50,3 +54,6 @@
 
 # Domain Name 발급
 
+![](https://user-images.githubusercontent.com/25100166/103523995-2e281c00-4ec0-11eb-9135-5ddc03f476a3.JPG)
+
+AWS Route 53에 접속해서 도메인 등록에 들어간다.
