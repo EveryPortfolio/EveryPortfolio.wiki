@@ -57,3 +57,18 @@
 ![](https://user-images.githubusercontent.com/25100166/103523995-2e281c00-4ec0-11eb-9135-5ddc03f476a3.JPG)
 
 AWS Route 53에 접속해서 도메인 등록에 들어간다.
+
+![](https://user-images.githubusercontent.com/25100166/103526911-e657c380-4ec4-11eb-90df-f667a9fa10d8.JPG)
+
+도메인 등록에 들어가서 원하는 도메인을 발급받는다.
+
+기다리면 도메인이 등록됬다는 메일을 받을 수 있다.
+
+
+# SSL 인증서 발급
+
+![](https://user-images.githubusercontent.com/25100166/103527247-62eaa200-4ec5-11eb-9e24-751a9ea4ef95.JPG)
+
+AWS Certificate Manager에 들어가서 인증서 요청을 누른다.
+
+
