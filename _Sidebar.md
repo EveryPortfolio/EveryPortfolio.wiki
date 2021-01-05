@@ -77,9 +77,6 @@
 ### 개발일지
 
 <details>
-<summary> <b> WEB</b></summary>
-
-<details>
 <summary> 1주차 </summary>
 <p>
 
