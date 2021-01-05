@@ -24,6 +24,17 @@
 
  즉 AWS 서버를 셋팅할 때 먼저 Region을 고르고 그 안에 AZ(가용 공간)을 설정하며, 뒤에 설정할 DB나 로드 밸런서가 같은 가용 영역에 활동하도록 설정해주어야 한다.
 
+   
+ - AWS에서 HTTPS 설정
+
+ AWS에서는 HTTPS 인증을 두가지 방식으로 제공하고 있다.
+ 1. 인스턴스에서 직접 인증서를 가지고 HTTPS 통신을 하도록 만드는 방법
+ 2. 가용공간에 들어오기 전에는 HTTPS용 로드밸런서가 통신해서 암호화 시키고 가용공간 내부에선 HTTP로 통신하게 하는 방법
+
+우린 2번째 방법을 이용해서 HTTPS 통신용 로드밸런서를 사용했다. 특히, 아마존에서 SSL 인증서를 받아서 사용하는 경우 아마존이 인증서를 내려받게 해주지 않기에 2번째 방법을 이용해 아마존이 제공하는 로드밸런서를 통해서 HTTPS 설정하도록 강제해 두었다.
+
+그래도 2번째 방법을 사용하면 AWS 인스턴스 내부에서 HTTPS 설정을 하지않고 일반적인 HTTP 설정만 해도 되고, 가용공간 내부에서 통신시에는 패킷들이 외부로 새어나갈 염려가 없으니깐 보안적으로도 문제가 없어 보인다.
+
 # AWS 인스턴스 생성
 
 ![](https://user-images.githubusercontent.com/25100166/103523918-033dc800-4ec0-11eb-9845-ede9de077397.JPG)
@@ -70,5 +81,21 @@ AWS Route 53에 접속해서 도메인 등록에 들어간다.
 ![](https://user-images.githubusercontent.com/25100166/103527247-62eaa200-4ec5-11eb-9e24-751a9ea4ef95.JPG)
 
 AWS Certificate Manager에 들어가서 인증서 요청을 누른다.
+
+![](https://user-images.githubusercontent.com/25100166/103603780-c0790000-4f52-11eb-950d-88775d5a1923.JPG)
+
+공인 인증서 발급을 누른다.
+
+![](https://user-images.githubusercontent.com/25100166/103603852-eacabd80-4f52-11eb-9fea-7d671a62459b.JPG)
+
+발급받은 Domain Name을 넣는다. 우리 서버는 everyportfolio.com 이기에 그 이름을 넣었다.
+
+![](https://user-images.githubusercontent.com/25100166/103603928-16e63e80-4f53-11eb-8adb-1668a04cae5e.JPG)
+
+이 Domain Name의 주인이 맞는지 검증하는 방법을 묻고 있는 것이다. 아까 Domain Name을 샀을 때 아마 각자의 이메일을 넣었을 텐데 난 그 이메일을 통해 인증하는 방법을 선택했다.
+
+이러고 태그를 달고 검토 요청을 보내면 등록된 메일로 인증하라는 메일이 날라오고 인증하면 SSL 인증서가 생성된다.
+
+# HTTPS용 로드 밸런서 발급
 
 
