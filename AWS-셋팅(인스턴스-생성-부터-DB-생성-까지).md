@@ -96,7 +96,7 @@ AWS Certificate Manager에 들어가서 인증서 요청을 누른다.
 
 이러고 태그를 달고 검토 요청을 보내면 등록된 메일로 인증하라는 메일이 날라오고 인증하면 SSL 인증서가 생성된다.
 
-# HTTPS용 로드 밸런서 발급
+# HTTPS용 로드 밸런서 설정
 
 ![](https://user-images.githubusercontent.com/25100166/103604523-b48e3d80-4f54-11eb-9089-d11bed2d678d.JPG)
 
