@@ -6,7 +6,7 @@
 4. HTTPS용 로드밸런서 생성
 5. DNS 호스팅 설정
 6. 인스턴스 Docker 와 Docker-compose 설정
-7. DB 설정 및 통신 확인
+7. Amazon RDS DB 설정 및 통신 확인
 
 
 
@@ -132,4 +132,51 @@ ACM(Amazon Certificate Management) 인증서 선택을 누르자. 그러면 이�
 이러면 설정이 끝나고 HTTPS용 로드밸런서가 생성이 될 것이다.
 
 # DNS 호스팅 설정
+
+![](https://user-images.githubusercontent.com/25100166/103605318-f0c29d80-4f56-11eb-8382-67ec1efcdceb.JPG)
+
+Amazon Route 53 서비스에서 호스팅 영역을 눌러준다.
+
+![](https://user-images.githubusercontent.com/25100166/103605383-1ea7e200-4f57-11eb-8f3f-ae3b2f9e3a24.JPG)
+
+우리가 호스팅을 원하는 Domain Name을 누른다.
+
+![](https://user-images.githubusercontent.com/25100166/103605449-426b2800-4f57-11eb-9c56-56f139e2096e.JPG)
+
+레코드 생성을 누르자
+
+![](https://user-images.githubusercontent.com/25100166/103605489-5878e880-4f57-11eb-8291-2588182523a4.JPG)
+
+단순 라우팅을 선택하자
+
+![](https://user-images.githubusercontent.com/25100166/103605531-734b5d00-4f57-11eb-8884-8b1a76474363.JPG)
+
+단순 레코드 정의를 눌러서 어떻게 라우팅 할지 설정해 주자
+
+![](https://user-images.githubusercontent.com/25100166/103605573-983fd000-4f57-11eb-8ca8-db5f9eed2ded.JPG)
+
+라우팅 할 자세한 Domain Name을 적고 Application/Classic Load Balancer 를 선택해 이전에 SSL 인증서를 넣어둔 로드밸런서를 선택해주자.
+
+이렇게 레코드를 생성하면 우리가 아는 Domain Name으로 들어가면 접속이 잘 되는 것을 확인할 수 있다.
+
+# 인스턴스 Docker와 Docker-compose 설정
+
+![](https://user-images.githubusercontent.com/25100166/103523497-451a3e80-4ebf-11eb-9e63-47152a6b47e1.JPG)
+
+이전에 소개했던 방법대로 인스턴스에 들어가자
+
+![](https://user-images.githubusercontent.com/25100166/103605905-7266fb00-4f58-11eb-8d80-5ab8d984074f.JPG)
+
+이렇게 치면 Docker가 설치 된다.
+
+![](https://user-images.githubusercontent.com/25100166/103605944-890d5200-4f58-11eb-8cc9-224ccdcc14fa.JPG)
+
+Docker Service를 시작해 주자. 이러면 Docker 설치가 끝이다.
+
+![](https://user-images.githubusercontent.com/25100166/103606018-c1149500-4f58-11eb-96ae-86839fdf33d5.JPG)
+
+Docker-compose를 위와 같은 방식으로 설치해주자. 이후 Docker-compose 명령어를 통해 설치가 잘되었는지 확인해 보자.
+참고로, [링크](https://somjang.tistory.com/entry/Docker-Amazon-Linux2-AMI-%EC%97%90%EC%84%9C-docker-compose-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)를 참조하였다.
+
+# Amazon RDS DB 설정과 통신
 
