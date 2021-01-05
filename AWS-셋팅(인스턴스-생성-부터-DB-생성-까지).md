@@ -180,3 +180,43 @@ Docker-compose를 위와 같은 방식으로 설치해주자. 이후 Docker-comp
 
 # Amazon RDS DB 설정과 통신
 
+![](https://user-images.githubusercontent.com/25100166/103606269-53b53400-4f59-11eb-87f7-b452de1daa15.JPG)
+
+Amazon RDS 서비스에 들어가서 데이터베이스 생성을 누르자.
+
+![](https://user-images.githubusercontent.com/25100166/103606354-865f2c80-4f59-11eb-849a-cdbc220add2e.JPG)
+
+원하는 DB를 만들어 주자. 우린 MYSQL DB를 이용했다. 그리고 아래 템플릿을 정해주자. 우린 프리티어 사용자이기에 프리티어로 했다.
+
+![](https://user-images.githubusercontent.com/25100166/103606426-b4447100-4f59-11eb-81b3-2dcb9a7e50e8.JPG)
+
+원하는 이름, 계정, 비밀번호를 설정해주고 밑에 DB 크기도 설정해주자.
+
+![](https://user-images.githubusercontent.com/25100166/103606693-65e3a200-4f5a-11eb-9630-5c1bfc90ccf6.JPG)
+
+네트워크 연결 설정을 해주자. VPC도 정하고, 가용영역도 정했다. 왠만하면 통신할 인스턴스와 같은 곳에 해두자.   
+그리고 우린 DB를 외부로 노출시키기 싫기에 퍼블릭 엑세스를 금지했다. 그리고 DB용 보안그룹을 따로 만들어서 설정했다.
+
+![](https://user-images.githubusercontent.com/25100166/103606639-451b4c80-4f5a-11eb-89ff-747abd95473d.JPG)
+
+위와 같이 DB용 보안그룹을 따로 만들고 인스턴스가 속한 그룹에서의 패킷을 받아드리도록 설정해 놓았다.
+
+이제 설정을 완료하고 대기하면 DB가 완성되어 있다. 그러면 이 DB를 어떻게 접속하는지 확인해보자.
+
+![](https://user-images.githubusercontent.com/25100166/103523497-451a3e80-4ebf-11eb-9e63-47152a6b47e1.JPG)
+
+다시 인스턴스로 들어가자. 참고로 퍼블릭 엑세스를 막아두었으면 로컬 컴퓨터에선 접근을 할 수 없다. 네트워크 인터페이스를 확인해보면 외부 IP가 존재하지 않는다.
+
+![](https://user-images.githubusercontent.com/25100166/103606831-c4a91b80-4f5a-11eb-8474-58556ac07d6a.JPG)
+
+AWS RDS의 DB 정보에 가면 엔드포인트에 DB 접속 Domain Name이 적혀있다. 그 이름을 이용해서 인스턴스에서 접근하자.
+
+![](https://user-images.githubusercontent.com/25100166/103606943-1487e280-4f5b-11eb-93d2-b2babb7450c4.JPG)
+
+위 명령어를 통해서 인스턴스에 Mysql client를 설치하자.
+
+![](https://user-images.githubusercontent.com/25100166/103607075-70eb0200-4f5b-11eb-93bb-15923b9e1e2a.JPG)
+
+위와 같은 명령어로 접속할 수 있다. 이때 DB Domain Name은 Amazon RDS의 DB 정보에 엔드포인트에 적혀있는 Domain Name이다.
+   
+이렇게 하면 AWS 셋팅이 마무리되고 원하는 기능들을 구현할 수 있을 것이다.
