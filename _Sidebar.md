@@ -151,7 +151,7 @@
 
 - [Webpack이란?](https://github.com/EveryPortfolio/EveryPortfolio/wiki/Webpack%EC%9D%B4%EB%9E%80%3F)
 - [Webpack 적용]()
-- [babel]()
+- [Babel](https://github.com/EveryPortfolio/EveryPortfolio/wiki/Babel)
 - [Github Action]()
 - [React 성능 최적화]()
 - [TDD란?](https://github.com/EveryPortfolio/EveryPortfolio/wiki/TDD%EB%9E%80%3F)
