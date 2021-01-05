@@ -17,7 +17,7 @@
 
 - [Day-1](https://github.com/EveryPortfolio/EveryPortfolio/wiki/-1%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day1](https://github.com/EveryPortfolio/EveryPortfolio/wiki/1%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day2]()
+- [Day2](https://github.com/EveryPortfolio/EveryPortfolio/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day3]()
 - [Day4]()
 - [Day5]()
