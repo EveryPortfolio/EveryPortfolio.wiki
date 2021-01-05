@@ -1,7 +1,7 @@
 
 ### Documents 📄
 * [DB 명세서]()
-* [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
+* [Ground Rules](https://github.com/EveryPortfolio/EveryPortfolio/wiki/Ground-Rules)
 * [WEB 폴더구조]()
 * [Backlog](https://github.com/EveryPortfolio/EveryPortfolio/wiki/BackLog)
 * [FlowChart]()
