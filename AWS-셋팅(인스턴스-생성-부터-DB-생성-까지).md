@@ -27,7 +27,7 @@
    
  - AWS에서 HTTPS 설정
 
- AWS에서는 HTTPS 인증을 두가지 방식으로 제공하고 있다.
+ AWS에서는 HTTPS 통신을 두가지 방식으로 제공하고 있다.
  1. 인스턴스에서 직접 인증서를 가지고 HTTPS 통신을 하도록 만드는 방법
  2. 가용공간에 들어오기 전에는 HTTPS용 로드밸런서가 통신해서 암호화 시키고 가용공간 내부에선 HTTP로 통신하게 하는 방법
 
@@ -98,4 +98,38 @@ AWS Certificate Manager에 들어가서 인증서 요청을 누른다.
 
 # HTTPS용 로드 밸런서 발급
 
+![](https://user-images.githubusercontent.com/25100166/103604523-b48e3d80-4f54-11eb-9089-d11bed2d678d.JPG)
+
+Amazon EC2 서비스에 들어가서 로드밸런서로 가서 로드밸런서 생성을 누른다.
+
+![](https://user-images.githubusercontent.com/25100166/103604566-cb349480-4f54-11eb-8819-4fab2cef6cbb.JPG)
+
+여러 로드밸런서가 있지만 우린 Application 로드밸런서를 이용하기에 그것을 생성해준다.
+
+![](https://user-images.githubusercontent.com/25100166/103604641-0afb7c00-4f55-11eb-8d46-7dbf843107a8.JPG)
+
+이름과 리스너 설정, 가용 영역을 선택해주자.    
+리스너는 HTTPS 용이니 HTTPS는 무조건 들어가 있어야 하며, 만약 HTTP로 요청이 들어오면 강제로 HTTPS로 리다이렉트 시키는 방법을 이용하기 위해서 HTTP도 설정했다.   
+가용영역은 최소 2개 이상 설정해 주어야 하며 !!무조건!! 하나의 가용영역엔 우리가 만든 인스턴스가 속해있어야 한다. (우린 ap-northeast-2c에 있어서 그것을 선택했다.)
+
+![](https://user-images.githubusercontent.com/25100166/103604835-8ceba500-4f55-11eb-81fb-0b07624d3d50.JPG)
+
+ACM(Amazon Certificate Management) 인증서 선택을 누르자. 그러면 이전에 만든 SSL 인증서를 선택할 수 있을 것이다.
+보안 정책은 어떤 방식의 프로토콜을 사용할 것인지 인데, 이 부분은 자세히 모르니 기본 셋팅이 되어 있는 것을 눌렀다.
+
+![](https://user-images.githubusercontent.com/25100166/103604977-e358e380-4f55-11eb-808f-0f4e505e50c5.JPG)
+
+방화벽을 위해서 어떤 보안 그룹에 속할 것인지 선택하는 부분인데 개인적으론 이전에 만들었던 인스턴스와 같은 보안 그룹에 속하도록 하면 좋은 것 같다.
+
+![](https://user-images.githubusercontent.com/25100166/103605030-0e433780-4f56-11eb-90a2-74fb3ee2e125.JPG)
+
+받아들인 패킷을 어떤 방식으로 라우팅 할 것인지 선택하는 것인데, 외부망에서 로드밸런서론 HTTPS, 내부 망에선 HTTP로 하기로 했으니 HTTP 설정을 하면 된다.
+
+![](https://user-images.githubusercontent.com/25100166/103605089-4185c680-4f56-11eb-870d-0f570d48c695.JPG)
+
+이젠 라우팅 될 대상을 선택해 주는 것이다. 내부망은 HTTP로 하기로 했으니 우리가 받길 원하는 인스턴스에 HTTP용 포트인 80포트를 설정해서 추가 해주면 된다.
+
+이러면 설정이 끝나고 HTTPS용 로드밸런서가 생성이 될 것이다.
+
+# DNS 호스팅 설정
 
