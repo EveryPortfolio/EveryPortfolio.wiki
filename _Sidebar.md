@@ -4,6 +4,7 @@
 * [Ground Rules](https://github.com/EveryPortfolio/EveryPortfolio/wiki/Ground-Rules)
 * [WEB 폴더구조]()
 * [Backlog](https://github.com/EveryPortfolio/EveryPortfolio/wiki/BackLog)
+* [기능 목록](https://github.com/EveryPortfolio/EveryPortfolio/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 * [FlowChart]()
 
 ### API 명세서 목록
