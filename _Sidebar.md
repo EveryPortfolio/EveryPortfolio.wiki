@@ -6,6 +6,7 @@
 * [Backlog](https://github.com/EveryPortfolio/EveryPortfolio/wiki/BackLog)
 * [기능 목록](https://github.com/EveryPortfolio/EveryPortfolio/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 * [FlowChart]()
+* [WireFrame](https://www.figma.com/file/WWAeZL7RR86O8sJ0TdcVbs/EveryPortfolio?node-id=0%3A1)
 
 ### API 명세서 목록
 * [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
