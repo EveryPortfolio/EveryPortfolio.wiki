@@ -29,7 +29,7 @@ Spring boot와 docker를 이용해서 하나의 API 서버를 구성하고 image
 # 구현 (간단하게 소개)
 
  1. [AWS 셋팅](https://github.com/EveryPortfolio/EveryPortfolio/wiki/AWS-%EC%85%8B%ED%8C%85(%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%83%9D%EC%84%B1-%EB%B6%80%ED%84%B0-DB-%EC%83%9D%EC%84%B1-%EA%B9%8C%EC%A7%80)) 에서 AWS 인스턴스 및 각종 셋팅을 먼저 했다.
- 2. 각종 인증 / 인가 서비스를 위한 API Gateway를 Spring Cloud Gateway를 통해 구현했다. 
+ 2. 각종 인증 / 인가 서비스를 위한 API Gateway를 Spring Cloud Gateway를 통해 구현했다. SCG는 기존의 Servlet과 달리 비동기로 작동하는 Netty 서버를 사용하였으며, 그렇기에 DB 연결과 같은 Blocking이 나는 코드들을 쓰는것을 지양했다.
  3. User API 서버에서 Refresh JWT(JSON Web Tokens) 방식으로 구현하였다. [Refresh JWT](https://github.com/EveryPortfolio/EveryPortfolio/wiki/Refresh-JWT) 에서 자세한 내용을 확인 할 수 있다.
  4. 서버간 통신을 위해 Docker-compose을 이용해 통합하고 호출했다.
  
