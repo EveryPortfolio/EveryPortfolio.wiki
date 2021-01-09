@@ -26,6 +26,10 @@ MSA는 기존의 설계 방식에 비해 몇가지 장점이 있다. 특히 아�
 
 Spring boot와 docker를 이용해서 하나의 API 서버를 구성하고 images를 만들어서 AWS 인스턴스에 올릴 계획이다. 그리고 API간 통신도 Docker network를 이용해 서로간 통신하도록 설정하여 통신에 큰 부담을 주지 않을 수 있다.
 
-# 구현
+# 구현 (간단하게 소개)
 
+ 1. [AWS 셋팅](https://github.com/EveryPortfolio/EveryPortfolio/wiki/AWS-%EC%85%8B%ED%8C%85(%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%83%9D%EC%84%B1-%EB%B6%80%ED%84%B0-DB-%EC%83%9D%EC%84%B1-%EA%B9%8C%EC%A7%80)) 에서 AWS 인스턴스 및 각종 셋팅을 먼저 했다.
+ 2. 각종 인증 / 인가 서비스를 위한 API Gateway를 Spring Cloud Gateway를 통해 구현했다.
+ 3. User API 서버에서 Refresh JWT(JSON Web Tokens) 방식으로 구현하였으며, 토큰은 API Gateway에서 1차적으로 검사를 했다.
+ 4. 서버간 통신을 위해 Docker-compose을 이용해 통합하고 호출했다.
  
