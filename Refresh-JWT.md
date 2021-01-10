@@ -16,11 +16,14 @@ Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access To
 
 그래서 아래 다시 장단점을 정리해 보겠습니다.
 
-1. 장점
+ - Refresh JWT 장점
+  1. Session과 달리 Server 입장에서 DB에 자주 접근하지 않아 좋습니다.
+  2. Rest API 입장에서 Session을 굳이 크게 신경쓰지 않아도 됩니다.
+  3. Token 관리하기가 용이합니다.
 
-
-2. 단점
-
+ - Refresh JWT 단점
+  1. 어느정도 보안성을 제공하지만 완벽한 보안을 제공하진 못합니다.
+  2. Token에 정보를 많이 담으면 담을수록 트래픽 부담이 커집니다.
 
  
 # 도입 이유
