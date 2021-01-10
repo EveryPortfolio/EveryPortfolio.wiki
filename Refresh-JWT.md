@@ -12,8 +12,8 @@ JWT는 Session으로 말하는 Server Side 인증/인가와 달리 Client에게 
 
 <Refresh JWT 그림>
 
-Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access Token으로 기존의 Token의 역할처럼 API와 통신시 사용합니다. 두번째 Token은 Refresh Token으로 Access Token이 만료되었을 때 새롭게 Access Token을 발급받기 위해서 사용되는 Token입니다. 
-이 Refresh JWT 방식은 기존에 Access Token의 탈취의 부작용 때문에 만료 시간을 짧게 만들어도 사용자 입장에선 큰 불편함을 느끼지 않도록 만들어 줍니다. 왜냐하면 Access Token이 만료되어도 Refresh Token을 통해 새롭게 Access Token을 받으면 되기 때문입니다. 하지만 Refresh Token 또한 탈취 위험이 있기에 Refresh Token은 Server Side의 인증 서버에 저장하여 Access Token을 발급 받을때마다 확인하도록 합니다. 
+Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access Token으로 기존의 Token의 역할처럼 API와 통신시 사용합니다. 두번째 Token은 Refresh Token으로 Access Token이 만료되었을 때 새롭게 Access Token을 발급받기 위해서 사용되는 Token입니다.    
+이 Refresh JWT 방식은 기존에 Access Token의 탈취의 부작용 때문에 만료 시간을 짧게 만들어도 사용자 입장에선 큰 불편함을 느끼지 않도록 만들어 줍니다. 왜냐하면 Access Token이 만료되어도 Refresh Token을 통해 새롭게 Access Token을 받으면 되기 때문입니다. 하지만 Refresh Token 또한 탈취 위험이 있기에 Refresh Token은 Server Side의 인증 서버에 저장하여 Access Token을 발급 받을때마다 확인하도록 합니다.    
  Refresh Token이 만약 탈취 됬다고 생각이 들면 인증 서버 입장에선 Refresh Token을 지워 버리면 새롭게 Access Token을 발급받지 못하기에 탈취자 입장에선 큰 소득이 없을 것이기에 보안상으로 일반 JWT보단 좋다고 할 수 있습니다. 하지만 Access Token이 탈취 당했을 때 기존의 JWT와 마찬가지로 이것을 강제로 만료 시킬 방법은 없기에 짧은 유효기간 동안 탈취자 입장에선 이득을 볼 수 있기에 완벽한 보안이라곤 말할 수 없습니다. 완벽한 보안을 위해선 사용자의 번거로움이 수반되기에 결국 사용자의 번거로움과 서버 보안성의 균형을 찾아야 되고 그 중앙이 제 생각엔 Refresh Token이라고 생각합니다.
 
 그래서 아래 다시 장단점을 정리해 보겠습니다.
