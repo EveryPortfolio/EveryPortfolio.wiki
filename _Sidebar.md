@@ -32,7 +32,7 @@
   <p>
 
   - [Day1]()
-  - [Day2]()
+  - [Day2](https://github.com/EveryPortfolio/EveryPortfolio/wiki/7%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [Day3]()
   - [Day4]()
   - [Day5]()
@@ -94,8 +94,8 @@
 <details><summary> 2주차 </summary>
 <p>
 
-- [Day1]()
-- [Day2]()
+- [Day1](https://github.com/EveryPortfolio/EveryPortfolio/wiki/6%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+- [Day2](https://github.com/EveryPortfolio/EveryPortfolio/wiki/7%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [Day3]()
 - [Day4]()
 - [Day5]()
