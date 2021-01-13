@@ -6,7 +6,7 @@ Refresh JWT(JSON Web Token)이란 일반적으로 사용하는 JWT에서 보안 
 
 JWT는 Session으로 말하는 Server Side 인증/인가와 달리 Client에게 관련된 정보를 넘겨서 API 호출시마다 JWT를 주며 인증/인가를 위한 Data를 Server측에 남겨두지 않을려고 하는 기법입니다. 쉽게 말하자면 Client Side 인증/인가 서비스라고 말할 수 있습니다. 하지만 언제나 Client 측에 많은 정보를 맡기게 되면 보안 이슈가 항상 터지게 되어있습니다.
 
-<보안 이슈 설명>
+![](https://user-images.githubusercontent.com/25100166/104398602-6a2f4100-5592-11eb-8d4e-cd3ae469bb15.JPG)
 
 만약 JWT 방식으로 인증/인가를 하는데 인증/인가하는 Token을 탈취한다면 탈취자 입장에선 Token만 Server에게 주면 마치 정당한 사용자 인양 서버와 통신을 할 수 있습니다. 그것을 막기 위해서 Token의 만료 시간을 짧게하여 자주 로그인 하게 만든다면 서비스를 이용하는 사용자 입장에서 번거로움을 느낄 수 밖에 없습니다. 이러한 단점을 어느정도 보안해 주기 위해서 Refresh용 Token을 제작하여 사용하는 방식이 바로 Refresh JWT 방식입니다.
 
