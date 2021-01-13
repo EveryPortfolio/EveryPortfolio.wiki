@@ -45,7 +45,7 @@ Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access To
 
  2. API Gateway에서 Response Header에 Access Token, Refresh Token이 존재하는지 확인합니다. 만약 존재하면 HMAC을 추가해서 변형되었는지 확인하며, AES256을 통해 암호화해서 배포합니다. 여기서 AES256의 키와 IV는 API Gateway가 처음 동작할때 랜덤하게 정해집니다.
 
-![]((https://user-images.githubusercontent.com/25100166/104400510-ed05cb00-5595-11eb-90fa-d28f765d627d.JPG)
+![](https://user-images.githubusercontent.com/25100166/104400510-ed05cb00-5595-11eb-90fa-d28f765d627d.JPG)
 
  3. Request Header에 Access Token, Refresh Token이 존재하면 암호를 복호화하여 HMAC과 Expired를 조사해 적절한지 검사합니다. 만약 적절하지 않다면 오류 메세지를 Return하여 재 발급 받도록 유도합니다. 
 
