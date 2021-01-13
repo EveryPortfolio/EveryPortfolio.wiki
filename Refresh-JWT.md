@@ -41,12 +41,17 @@ Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access To
 ![Token 발급 Utility](https://user-images.githubusercontent.com/25100166/104400202-7cf74500-5595-11eb-8afd-6606bc303b1f.JPG)
  1. 인증 서버에 Access Token, Refresh Token 발급 클래스를 만들어서 나름대로 정의한 방식대로 발급합니다. 전 임시로 Access Token엔 {id, auth, expired} 형식의 JSON으로 구성하기로 했으며, Refresh Token은 {id, expired, token} 형식으로 구성하기로 했습니다. 이떄 Refresh Token의 token은 생성 할때 마다 Random하게 동작하며 User DB에 ID와 매핑되게 저장하도록 하였습니다.
 
-<API Gateway AES256, HMAC 제작 보여주기>
+![](https://user-images.githubusercontent.com/25100166/104400351-b5971e80-5595-11eb-872a-83ce92cdb795.JPG)
 
  2. API Gateway에서 Response Header에 Access Token, Refresh Token이 존재하는지 확인합니다. 만약 존재하면 HMAC을 추가해서 변형되었는지 확인하며, AES256을 통해 암호화해서 배포합니다. 여기서 AES256의 키와 IV는 API Gateway가 처음 동작할때 랜덤하게 정해집니다.
 
+![]((https://user-images.githubusercontent.com/25100166/104400510-ed05cb00-5595-11eb-90fa-d28f765d627d.JPG)
+
  3. Request Header에 Access Token, Refresh Token이 존재하면 암호를 복호화하여 HMAC과 Expired를 조사해 적절한지 검사합니다. 만약 적절하지 않다면 오류 메세지를 Return하여 재 발급 받도록 유도합니다. 
 
- 4. Access Token이 적절하다면 내용의 id와 auth를 Request Body에 써넣고 Routing 해줍니다. Refresh Token은 refresh-token에 넣어서 Routing 해줍니다.
+ 4. Access Token이 적절하다면 Request Header에 복호화된 Access Token을 써넣고 Routing 해줍니다. Refresh Token은 Request Header의 refresh-token에 넣어서 Routing 해줍니다.
 
  5. API 입장에선 굳이 token 검증을 하지 않아도 id와 auth를 통해 현 사용자가 누구인지 확인 할 수 있습니다. 이 정보를 바탕으로 정보를 제공해줍니다.
+
+![](https://user-images.githubusercontent.com/25100166/104400728-3e15bf00-5596-11eb-9001-7dd1644c5ade.JPG)
+ 6. Access Token을 재발급 받기위해 요청하면 User API 에서 Refresh Token을 DB와 비교하고 Access Token을 재발급 해줍니다.
