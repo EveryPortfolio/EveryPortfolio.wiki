@@ -37,8 +37,8 @@ Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access To
 
 # 구현
 
- <인증서버 JwtGenerateUtility Class 보여주기>
-
+ ![인증서버 Controller](https://user-images.githubusercontent.com/25100166/104400106-56d1a500-5595-11eb-8048-d687e89ff54f.JPG)
+![Token 발급 Utility](https://user-images.githubusercontent.com/25100166/104400202-7cf74500-5595-11eb-8afd-6606bc303b1f.JPG)
  1. 인증 서버에 Access Token, Refresh Token 발급 클래스를 만들어서 나름대로 정의한 방식대로 발급합니다. 전 임시로 Access Token엔 {id, auth, expired} 형식의 JSON으로 구성하기로 했으며, Refresh Token은 {id, expired, token} 형식으로 구성하기로 했습니다. 이떄 Refresh Token의 token은 생성 할때 마다 Random하게 동작하며 User DB에 ID와 매핑되게 저장하도록 하였습니다.
 
 <API Gateway AES256, HMAC 제작 보여주기>
