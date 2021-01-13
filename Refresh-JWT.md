@@ -10,7 +10,7 @@ JWT는 Session으로 말하는 Server Side 인증/인가와 달리 Client에게 
 
 만약 JWT 방식으로 인증/인가를 하는데 인증/인가하는 Token을 탈취한다면 탈취자 입장에선 Token만 Server에게 주면 마치 정당한 사용자 인양 서버와 통신을 할 수 있습니다. 그것을 막기 위해서 Token의 만료 시간을 짧게하여 자주 로그인 하게 만든다면 서비스를 이용하는 사용자 입장에서 번거로움을 느낄 수 밖에 없습니다. 이러한 단점을 어느정도 보안해 주기 위해서 Refresh용 Token을 제작하여 사용하는 방식이 바로 Refresh JWT 방식입니다.
 
-<Refresh JWT 그림>
+![](https://user-images.githubusercontent.com/25100166/104399716-964bc180-5594-11eb-95e8-f8292136bc32.JPG)
 
 Refresh JWT는 2가지 Token으로 분리됩니다. 첫번째 Token은 Access Token으로 기존의 Token의 역할처럼 API와 통신시 사용합니다. 두번째 Token은 Refresh Token으로 Access Token이 만료되었을 때 새롭게 Access Token을 발급받기 위해서 사용되는 Token입니다.    
 이 Refresh JWT 방식은 기존에 Access Token의 탈취의 부작용 때문에 만료 시간을 짧게 만들어도 사용자 입장에선 큰 불편함을 느끼지 않도록 만들어 줍니다. 왜냐하면 Access Token이 만료되어도 Refresh Token을 통해 새롭게 Access Token을 받으면 되기 때문입니다. 하지만 Refresh Token 또한 탈취 위험이 있기에 Refresh Token은 Server Side의 인증 서버에 저장하여 Access Token을 발급 받을때마다 확인하도록 합니다.    
