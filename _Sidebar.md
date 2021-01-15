@@ -98,7 +98,7 @@
 - [Day7](https://github.com/EveryPortfolio/EveryPortfolio/wiki/7%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [Day8](https://github.com/EveryPortfolio/EveryPortfolio/wiki/8%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [Day9](https://github.com/EveryPortfolio/EveryPortfolio/wiki/9%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [Day10]()
+- [Day10](https://github.com/EveryPortfolio/EveryPortfolio/wiki/10%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 </p>
 </details>
