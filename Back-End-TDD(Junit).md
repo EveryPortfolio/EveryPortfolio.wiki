@@ -39,3 +39,16 @@
 
 # 통합 테스트
 
+ Spring Boot의 모든 기능을 사용해서 테스트를 할 수 있다. Junit에서 @SpringBootTest를 이용해서 진행할 수 있으며, mockMVC를 통해서 request와 response를 구성할 수 있다.
+
+![](https://user-images.githubusercontent.com/25100166/104868458-bc9fa180-5986-11eb-8c9d-34a52ba1cf24.JPG)
+
+간단히 테스트 해본 예시이다. mockMVC를 받아오고 Request와 Response의 값들을 비교하고 있다. 또한 Spring boot 프로젝트를 만들면 기본적으로 들어있는 contextLoad를 통해 설정 파일들이 제대로 로딩되는지 확인 해볼 수 있다.
+
+![](https://user-images.githubusercontent.com/25100166/104868584-1738fd80-5987-11eb-8813-3aacd80869bc.png)
+
+단위 테스트에서 진행했던 방식과 마찬가지로 Run 버튼을 누르면 테스트 해볼수 있다.
+
+![](https://user-images.githubusercontent.com/25100166/104868617-3c2d7080-5987-11eb-8e59-47f0c62ada80.JPG)
+
+단위 테스트와 비슷한 테스트 결과를 확인할 수 있는데, 단위 테스트때보단 오래 걸린다. 아마 Spring boot의 모든 내용을 loading하기에 그런것 같다.
