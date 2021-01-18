@@ -10,5 +10,32 @@
   
 # 단위 테스트
 
+ 단위 테스트는 하나의 메소드나 클래스의 동작을 확인할 때 사용할 수 있다. Junit 4.0 이후엔 @Test당 하나의 Unit 테스트가 동작하고 Intellij와 같은 IDE 에서 테스트를 도와준다. 또한 Mock 라이브러리를 통해 가짜 인스턴스를 활용해 현재 구현하기 어려운 메소드들을 대체할 수 있다.
+
+![](https://user-images.githubusercontent.com/25100166/104867686-ce804500-5984-11eb-88ab-816818b68614.JPG)
+
+위 예시에서 UserMapper엔 DB와 연동되는 각종 쿼리들이 들어가 있지만 현재 DB와 연동되지 않게하기 위해서 Mock 라이브러리를 이용해 가짜 인스턴스를 제작했다. 그리고 특정 메소드의 입력에 대한 값을 정의해두고 동작하게 하여 테스트엔 무리가 없도록 만들었다.
+
+![](https://user-images.githubusercontent.com/25100166/104867854-2fa81880-5985-11eb-8393-ab62fd999046.png)
+
+ Intellij에서 위와 같이 실행하면 단위 테스트를 실행할 수 있을 것이다.
+
+![](https://user-images.githubusercontent.com/25100166/104867953-667e2e80-5985-11eb-8f12-df70eadd0eec.JPG)
+
+ 위 테스트의 결과이다. System.print를 이용했기에 true라는 값도 나왔으며 assert 함수도 정상적으로 이상없다고 통과 시켜 주었다.
+
+ 위 예시는 하나의 메소드 나 클래스에 대한 단위 테스트이며 Spring boot에서 하나의 기능을 테스트 해주기 위해서 Junit에서 여러 Annotation을 지원해준다.
+
+1. @WebMVCTest
+ 통합 테스트에선 모든 Bean을 Load하지만 여기선 Web과 관련된 Bean만을 Load시켜 테스트 하는 방식이다. 그래서 빠르지만 사실 테스트할때 빠른게 크게 중요한진 잘 모르겠다..
+
+2. @WebFluxTest
+ Spring WebFlux라는 비동기 서버에 대해서 Test를 해주는 Annotation이다. Servlet과 구조가 상당히 다르기에 유의를 해야된다.
+
+3. @DataJpaTest
+ Database에 대해서만 테스트 해보기 위해서 사용되는 Annotation이다. 기본적으로 in-memory embedded database에서 테스트 하지만 자신이 원하는 DB에서 테스트 하기 위해선 @AutoConfigureTestDatabase를 이용해 볼 수 있다.
+
+여러가지 존재하지만 제대로 사용해 본적이 없다. 일단 [공식 문서](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-test-auto-configuration.html#test-auto-configuration) 에서 확인하면서 부족한 부분이 있으면 더 채워 넣겠다.
+
 # 통합 테스트
 
