@@ -1,2 +1,2 @@
-[1-2주차 백로그](https://docs.google.com/spreadsheets/d/132_8cte2tlQRVKm_j5vIq9giC6ltXJ_o-MjokW6a3xA/edit#gid=0)  
-[3주차 백로그]()
+[프론트 백로그](https://docs.google.com/spreadsheets/d/132_8cte2tlQRVKm_j5vIq9giC6ltXJ_o-MjokW6a3xA/edit#gid=0)  
+[백엔드 백로그](https://docs.google.com/spreadsheets/d/1AhUdSJDtrSOAmas_QooU_DOVxcyZX9M-Y8O7EgebutY/edit#gid=0)
