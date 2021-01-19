@@ -9,7 +9,7 @@
 * [WireFrame](https://www.figma.com/file/WWAeZL7RR86O8sJ0TdcVbs/EveryPortfolio?node-id=0%3A1)
 
 ### API 명세서 목록
-* [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
+* [API]()
 
 ### 데일리 스크럼 🍕
 
