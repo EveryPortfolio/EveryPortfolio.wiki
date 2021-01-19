@@ -43,8 +43,8 @@
 <details><summary> 3주차 </summary>
 <p>
 
-- [Day11](https://github.com/EveryPortfolio/EveryPortfolio/wiki/11%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day12]()
+- [Day11]()
+- [Day12](https://github.com/EveryPortfolio/EveryPortfolio/wiki/12%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day13]()
 - [Day14]()
 - [Day15]()
