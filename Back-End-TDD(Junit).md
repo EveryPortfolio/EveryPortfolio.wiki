@@ -35,7 +35,7 @@
 3. @DataJpaTest
  Database에 대해서만 테스트 해보기 위해서 사용되는 Annotation이다. 기본적으로 in-memory embedded database에서 테스트 하지만 자신이 원하는 DB에서 테스트 하기 위해선 @AutoConfigureTestDatabase를 이용해 볼 수 있다.
 
-여러가지 존재하지만 제대로 사용해 본적이 없다. 일단 [공식 문서](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-test-auto-configuration.html#test-auto-configuration) 에서 확인하면서 부족한 부분이 있으면 더 채워 넣겠다.
+여러가지 존재하지만 제대로 사용해 본적이 없다. 일단 [공식 문서](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-test-auto-configuration.html#test-auto-configuration) 에서 확인하면서 직접 사용해 보고 부족한 부분이 있으면 더 채워 넣겠다.
 
 # 통합 테스트
 
