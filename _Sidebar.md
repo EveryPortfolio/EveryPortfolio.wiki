@@ -7,6 +7,7 @@
 * [기능 목록](https://github.com/EveryPortfolio/EveryPortfolio/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 * [FlowChart](https://github.com/EveryPortfolio/EveryPortfolio/wiki/Flow-Chart)
 * [WireFrame](https://www.figma.com/file/WWAeZL7RR86O8sJ0TdcVbs/EveryPortfolio?node-id=0%3A1)
+* [에러 코드 목록]()
 
 ### API 명세서 목록
 * [API]()
