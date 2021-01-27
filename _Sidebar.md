@@ -10,7 +10,7 @@
 * [에러 코드 목록](https://docs.google.com/spreadsheets/d/1ohRQ_RHSRC9YZLxnmA7q4tLLiyf4YTnuzjZwcQOq3XA/edit#gid=0)
 
 ### API 명세서 목록
-* [API]()
+* [API](https://github.com/EveryPortfolio/EveryPortfolio/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### 데일리 스크럼 🍕
 
