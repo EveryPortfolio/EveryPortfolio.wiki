@@ -58,8 +58,8 @@
 
 - [Day16]()
 - [Day17](https://github.com/EveryPortfolio/EveryPortfolio/wiki/17%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day18]()
-- [Day19]()
+- [Day18](https://github.com/EveryPortfolio/EveryPortfolio/wiki/18%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day19](https://github.com/EveryPortfolio/EveryPortfolio/wiki/19%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day20]()
 
 </p>
