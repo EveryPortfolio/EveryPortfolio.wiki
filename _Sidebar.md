@@ -122,7 +122,7 @@
 - [Day16](https://github.com/EveryPortfolio/EveryPortfolio/wiki/16%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [Day17](https://github.com/EveryPortfolio/EveryPortfolio/wiki/17%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [Day18](https://github.com/EveryPortfolio/EveryPortfolio/wiki/18%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [Day19]()
+- [Day19](https://github.com/EveryPortfolio/EveryPortfolio/wiki/19%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [Day20]()
 
 </p>
