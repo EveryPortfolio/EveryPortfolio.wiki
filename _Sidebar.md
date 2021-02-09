@@ -152,7 +152,7 @@
 <p>
 
 - [Day26](https://github.com/EveryPortfolio/EveryPortfolio/wiki/26%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-- [Day27]()
+- [Day27](https://github.com/EveryPortfolio/EveryPortfolio/wiki/27%EC%9D%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 </p>
 </details>
