@@ -79,7 +79,7 @@
 <details><summary> 6주차 </summary>
 <p>
 
-- [Day26]()
+- [Day26](https://github.com/EveryPortfolio/EveryPortfolio/wiki/2021-02-08-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day27]()
 
 </p>
