@@ -80,7 +80,7 @@
 <p>
 
 - [Day26](https://github.com/EveryPortfolio/EveryPortfolio/wiki/2021-02-08-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day27]()
+- [Day27](https://github.com/EveryPortfolio/EveryPortfolio/wiki/2021-02-09-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </p>
 </details>
